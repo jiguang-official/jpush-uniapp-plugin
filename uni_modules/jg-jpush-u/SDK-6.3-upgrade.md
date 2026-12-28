@@ -1,6 +1,6 @@
 # 1.3.2 SDK 升级与公开接口
 
-1.3.2：Android JPush6.3.0（JCore5.6.0由Maven传递依赖解析）；iOS内嵌官方JPush6.3.0/JCore5.6.0 device arm64静态库；Harmony @jg/push1.5.0。旧JG-JPush插件线独立维护。
+1.3.2：Android JPush6.3.0（JCore5.6.0由Maven传递依赖解析）；iOS内嵌官方JPush6.3.0/JCore5.6.0 device arm64静态库；Harmony @jg/push1.5.0。
 
 ## 接口与事件矩阵
 
